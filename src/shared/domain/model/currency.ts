@@ -3,7 +3,7 @@ type UpperCaseLetter = 'A' | 'B' | 'C' | 'D' | 'E' | 'F' | 'G' | 'H' | 'I' | 'J'
 // Nota: TypeScript tiene problemas procesando +17,000 combinaciones.
 // Una alternativa es usar un string genérico o validar en el constructor.
 export type CurrencyCode = string;
-
+//aaaaaa
 export class Currency {
     private readonly _code: CurrencyCode;
 
